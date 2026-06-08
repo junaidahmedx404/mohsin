@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/mohsin/static/css/main.207ac635.css",
+    "main.js": "/mohsin/static/js/main.30a4ef97.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/mohsin/static/js/453.fd2f0c4a.chunk.js",
+    "static/media/Screenshot (50).png": "/mohsin/static/media/Screenshot (50).bf33bf667b935401a8a0.png",
+    "static/media/Profile.jpeg": "/mohsin/static/media/Profile.16e60a6d980d2216d7eb.jpeg",
+    "index.html": "/mohsin/index.html",
+    "main.207ac635.css.map": "/mohsin/static/css/main.207ac635.css.map",
+    "main.30a4ef97.js.map": "/mohsin/static/js/main.30a4ef97.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/mohsin/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.207ac635.css",
+    "static/js/main.30a4ef97.js"
+  ]
+}
